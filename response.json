@@ -1,0 +1,1 @@
+{"statusCode": 200, "body": "{\"message\": \"ETL ejecutado exitosamente\", \"records_processed\": 1, \"output_location\": \"s3://comunidades-energeticas-data/comunidades_energeticas_procesado.csv\"}"}

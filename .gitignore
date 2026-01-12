@@ -1,0 +1,46 @@
+# CDK
+.cdk.staging/
+cdk.out/
+cdk.context.json
+
+# Python
+*.pyc
+__pycache__/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Secrets (nunca commitear)
+google-credentials*.json
+credentials*.json
+neural-caldron-483921-k2-8b2230fb54e8.json
+
+# AWS SAM
+.aws-sam/
+
+# Lambda Layers (dependencias instaladas - no commitear)
+lambda/layers/python/python/
+
+.claude/
